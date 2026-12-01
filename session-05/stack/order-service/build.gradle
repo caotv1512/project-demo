@@ -14,8 +14,10 @@ ext {
 
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'co.elastic.logging:logback-ecs-encoder:1.6.0'
     implementation 'org.springframework.boot:spring-boot-starter-jdbc'
-    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+implementation 'io.micrometer:micrometer-registry-prometheus'      
+implementation 'org.springframework.boot:spring-boot-starter-actuator'
     // OpenFeign: goi service khac nhu goi ham Java
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
     runtimeOnly   'org.postgresql:postgresql'
